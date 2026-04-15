@@ -1,0 +1,27 @@
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.social-btn {
+  flex: 1;
+  height: 55px;
+  background-color: white !important;
+  border: 1px solid #f0f0f0;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Colors for the icons */
+.fa-google { color: #DB4437 !important; }
+.fa-apple { color: #000000 !important; }
+.fa-facebook { color: #4267B2 !important; }
+
+.social-btn i {
+  font-size: 22px;
+}
